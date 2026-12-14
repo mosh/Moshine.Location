@@ -54,20 +54,12 @@
     <Architecture>all</Architecture>
     <SimulatorArchitecture>all</SimulatorArchitecture>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Island.Darwin.tvOS' ">
+  <PropertyGroup Condition=" '$(Target)' == 'Island.Darwin.tvOS' "> 
     <Mode>Island</Mode>
     <SubMode>Darwin</SubMode>
     <SDK>tvOS</SDK>
   </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Island.Darwin.watchOS' ">
-    <Mode>Island</Mode>
-    <SubMode>Darwin</SubMode>
-    <SDK>watchOS</SDK>
-    <GenerateBitcode>True</GenerateBitcode>
-    <Architecture>all</Architecture>
-    <SimulatorArchitecture>all</SimulatorArchitecture>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Target)' == 'Island.WebAssembly' ">
+   <PropertyGroup Condition=" '$(Target)' == 'Island.WebAssembly' ">
     <Mode>Island</Mode>
     <SubMode>WebAssembly</SubMode>
   </PropertyGroup>
